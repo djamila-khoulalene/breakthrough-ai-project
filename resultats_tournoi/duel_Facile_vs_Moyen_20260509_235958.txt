@@ -1,0 +1,30 @@
+================================================================
+DUEL BREAKTHROUGH — Rapport de résultats
+================================================================
+Date de lancement : 09/05/2026 23:59:58
+IA A               : Facile
+IA B               : Moyen
+Nombre de parties  : 50
+================================================================
+  [10/50] A=1 B=9 nuls=0  |  vainqueur=Moyen  coups=63  6.4s
+  [20/50] A=4 B=16 nuls=0  |  vainqueur=Facile  coups=64  5.8s
+  [30/50] A=5 B=25 nuls=0  |  vainqueur=Moyen  coups=71  9.3s
+  [40/50] A=7 B=33 nuls=0  |  vainqueur=Moyen  coups=53  6.9s
+  [50/50] A=8 B=42 nuls=0  |  vainqueur=Moyen  coups=75  9.3s
+
+════════════════════════════════════════════════════════
+  Facile (easy)  vs  Moyen (medium)
+────────────────────────────────────────────────────────
+  Parties            : 50
+  Victoires Facile    :    8  (blancs=6 / noirs=2)
+  Victoires Moyen     :   42  (blancs=23 / noirs=19)
+  Nuls               :    0
+────────────────────────────────────────────────────────
+  Coups moy.         : 60.2
+  Temps moy/partie   : 7.8830s
+  Noeuds moy.        : 123,605
+  Temps moy/coup     : 130.99ms
+════════════════════════════════════════════════════════
+================================================================
+Fin : 10/05/2026 00:06:32
+================================================================

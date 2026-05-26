@@ -1,0 +1,4 @@
+IA_A,Diff_A,IA_B,Diff_B,N_parties,A_wins,B_wins,Nuls,A_wins_blancs,A_wins_noirs,B_wins_blancs,B_wins_noirs,Coups_moy,Temps_moy_s,Noeuds_moy,Temps_par_coup_ms
+Facile,easy,Moyen,medium,50,7,43,0,6,1,24,19,58.4,10.1475,121784,173.64
+Facile,easy,Difficile,hard,50,3,47,0,1,2,23,24,51.2,118.9482,1788232,2321.39
+Moyen,medium,Difficile,hard,50,10,40,0,3,7,18,22,64.0,158.4144,2518645,2476.0
